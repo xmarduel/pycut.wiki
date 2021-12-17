@@ -83,7 +83,7 @@ this purpose (<span style="color:#ff0080">TODO</span>)</p>
 
 <p>Infact, as far as I have understood, the tabs have to be created in the original svg,
 and this is not very practical. It would be nicer to make as in <strong>GrblGru</strong> 
-where the tabs are simply set "on the fly" on the svg view by indicating how many tabs one wishes
+where the tabs are simply set "on the fly" on the graphic view by indicating how many tabs one wishes
 (with their "types": ROUND etc. plus height/length). They then appear on the viewer and can
 be interactively dragged on the toolpath.</p>
 <p>This is how the tabs should be implemented I think. So the svg viewer has to be 
