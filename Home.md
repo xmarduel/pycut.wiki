@@ -1,7 +1,7 @@
 <h2>PyCut</h2>
 
-<p><span style="color:#ff0080">**Warning: PyCut s´is still in very earlier dev, the software is completely beta. **
-**There is not even a version number**</span></p>
+**Warning: PyCut is still in very earlier dev, the software is completely beta.**
+**There is not even a version number**
 
 <p><strong>PyCut</strong> is a clone of <strong>jsCut</strong>, the excellent (at least for beginners) 
 CAM, web-based programm, that takes as input svg files and generates G-Code. 
@@ -20,8 +20,9 @@ although free, makes limitations (among others) on the choices of the fonts
 - which is quite a shame...</p>
 
 <p>An other point is (to me) the "major" shortcoming of <strong>jsCut</strong>: the fact that it is a web
-application: sure for developpers who know javascript technology it is very
-productive, but how many users are able to improve <strong>jsCut</strong> on their own? only a
+application: sure web apps run in the browser (no need of installation), and for developpers who know
+javascript technologies it is very productive, 
+but how many users are/were able to improve <strong>jsCut</strong> on their own? only a
 few I guess: it is not as easy as one may think. This is due to my opinion to
 the fact javascript/html frameworks are just a pain to understand for people not
 used to the web technologies (which by the way change lets say every 3 years...). 
@@ -30,19 +31,18 @@ Traditional desktop applications are a lot easier to hack (yes!)</p>
 <p>Web technologies change every 3 years? Consider <strong>jsCut</strong> GUI itself, which is
 based on the "polymer" HTML framework, which is (used to be) an excellent framework. 
 Who which is new to javascript has ever heard of this lib before?! It is even not that old! 
-And "polymer" is also based on so-called "html
-imports", which are in 2022 theoretically no more allowed (as far as know)... 
 How many html files/lines of code are neccessary 
-to achieve the task, compared to, when written in python, only a few Qt Ui files 
+to achieve the task, compared to, when written in python, only one Qt Ui file
 for the design and the python main program having max 1000 lines of code? 
-(Ok,there are other files around).
+(Ok,there are other big files around).
 I believe as well that the python code is also much easier to understand
 than the <strong>jsCut</strong> code. Nothing at all against <strong>jsCut</strong>, it is just the web stuff.</p>
 
 <p>So PyCut is written in python, with the GUI with PySide6. I actually use Python-3.9. 
-It can be of importance for the Clipper SWIG wrapper. It seems different versions of python
-load DLL differently. In all cases, for Python-3.9 it seems that, for windows, some mingw64 libs are required alongside the 
-generated .pyd wrapper. These few libs have been pushed in the repository. I did not try wrappers for linux/macos.</p>
+It can be of importance for the Clipper SWIG wrapper on MS windows. It seems different versions of python
+load DLLs differently. In all cases, for Python-3.9 it seems that some mingw64 libs are required alongside the 
+generated .pyd wrapper (setting the PATH did not help). 
+These few libs have been pushed in the repository. I did not try wrappers for linux/macos.</p>
 
 <p>Hopefully there will be users that will be able to contribute. There is a developper doc for 
 this purpose (<span style="color:#ff0080">TODO</span>)</p>
