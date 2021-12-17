@@ -39,7 +39,7 @@ I believe as well that the python code is also much easier to understand
 than the <strong>jsCut</strong> code. Nothing at all against <strong>jsCut</strong>, it is just the web stuff.</p>
 
 <p>So PyCut is written in python, with the GUI with PySide6. I actually use Python-3.9. 
-It can be of importance for the Clipper SWIG wrapper on MS windows. It seems different versions of python
+IThe Python version can be of importance for the Clipper SWIG wrapper on MS windows. It seems different versions of python
 load DLLs differently. In all cases, for Python-3.9 it seems that some mingw64 libs are required alongside the 
 generated .pyd wrapper (setting the PATH did not help). 
 These few libs have been pushed in the repository. I did not try wrappers for linux/macos.</p>
