@@ -1,5 +1,8 @@
 <h2>PyCut</h2>
 
+<p><span style="color:#ff0080">Warning: PyCut s´is still in very earlier dev, the software is completely beta. 
+There is not even a version number</span></p>
+
 <p><strong>PyCut</strong> is a clone of <strong>jsCut</strong>, the excellent (at least for beginners) 
 CAM, web-based programm, that takes as input svg files and generates G-Code. 
 So why this rewrite ?</p>
