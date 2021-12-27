@@ -84,4 +84,6 @@ where the tabs are simply set "on the fly" on the graphic view by indicating how
 be interactively dragged on the toolpath (Correction: no, they can't).</p>
 <p>This is how the tabs should be implemented I think. So the svg viewer has to be 
 more widget-like and interactiv.</p>
-<p>But of course, when done, the gcode generation will be -again- stolen from jsCut...</p>
+<p>Maybe I will generate the G code with TAB handling in python on my own, it is problably the easiest to do 
+(instead of copying jscut code), the algorithm seems not to be too difficult (only has to go up when entering a tab area
+and down when leaving the tab area)</p>
