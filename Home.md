@@ -43,12 +43,12 @@ this purpose (<span style="color:#ff0080">TODO</span>)</p>
 <p>So the idea is the following:</p>
 <ul>
   <li>MainWindow in PySide <span style="color:#00a000"> DONE</span></li>
-  <li>in PySide, display the SVG viewer stuff (QGraphicsView with SvgItem) <span style="color:#00a000"> DONE (geometry previews, toolpaths)</span></li>
+  <li>in PySide, display the SVG viewer stuff (QGraphicsView with SvgItem) <span style="color:#00a000"> DONE (tabs, geometry previews, toolpaths)</span></li>
   <li>in PySide, display the WebGL stuff (QEngineView)<span style="color:#00a000"> DONE</span></li>
   <li>G-Code Generation (lot of js code to understand) <span style="color:#00a000"> DONE</span></li>
   <li>G-Code generation with spindle control (actually absent in <strong>jsCut</strong> -wow! what a feature!-) <span style="color:#00a000">DONE</span></li>
   <li>G-Code viewer (as in Candle)<span style="color:#00a000"> DONE</span></li>
-  <li>Tabs handling, somehow handled differently <span style="color:#1111ff">IN PROGRESS</span></li>
+  <li>Tabs handling, somehow handled differently than is jsCut <span style="color:#1111ff">IN PROGRESS</span></li>
 </ul>
 
 <p>After that</p>
