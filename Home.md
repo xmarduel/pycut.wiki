@@ -56,8 +56,7 @@ this purpose (<span style="color:#ff0080">TODO</span>)</p>
 	  </ul>
   </li>
   <li>a great gcode simulator -in webgl-</li>
-  <li>the CAM stuff, based on the Clipper library as well as some c++ code with js wrapper:
-     hopefully a swig wrapper or something equivalent is feasible</li>
+  <li>the CAM stuff, based on the Clipper library (simple enough for me)</li>
 </ul>
 
 <p>So the idea is the following:</p>
@@ -68,22 +67,11 @@ this purpose (<span style="color:#ff0080">TODO</span>)</p>
   <li>G-Code Generation (lot of js code to understand) <span style="color:#00a000"> DONE</span></li>
   <li>G-Code generation with spindle control (actually absent in <strong>jsCut</strong> -wow! what a feature!-) <span style="color:#00a000">DONE</span></li>
   <li>G-Code viewer (as in Candle)<span style="color:#00a000"> DONE</span></li>
+  <li>Tabs handling, somehow handled differently <span style="color:#1111ff">IN PROGRESS</span></li>
 </ul>
 
 <p>After that</p>
 <ul>
-  <li>Tabs handling ? (cam c++ wrapper + js code, nothing done at this point) <span style="color:#ff0080">TODO</span></li>
-  <li>Migrating WebGL stuff to "native" python ? (QGraphicsView I guess, or PyOpenGL) <span style="color:#ff0080">TODO</span></li>
-  <li>Toolpaths for vPocket operations ? (cam c++ wrapper, nothing done at this point) <span style="color:#ff0080">TODO</span></li>
+  <li>Migrating WebGL stuff to "native" python ? (QtOpenGL) <span style="color:#ff0080">TODO</span></li>
+  <li>or using opencamlib (they say its ok but the GUI has to be done by the client app) <span style="color:#ff0080">TODO</span></li>
 </ul>
-
-<p>Infact, as far as I have understood, the tabs have to be created in the original svg,
-and this is not very practical. It would be nicer to make as in <strong>GrblGru</strong> 
-where the tabs are simply set "on the fly" on the graphic view by indicating how many tabs one wishes
-(with their "types": ROUND etc. plus height/length). They then appear on the viewer and can
-be interactively dragged on the toolpath (Correction: no, they can't).</p>
-<p>This is how the tabs should be implemented I think. So the svg viewer has to be 
-more widget-like and interactiv.</p>
-<p>Maybe I will generate the G code with TAB handling in python on my own, it is problably the easiest to do 
-(instead of copying jscut code), the algorithm seems not to be too difficult (only has to go up when entering a tab area
-and down when leaving the tab area)</p>
