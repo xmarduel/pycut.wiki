@@ -45,9 +45,9 @@ this purpose (<span style="color:#ff0080">TODO</span>)</p>
   <li>in PySide, display the SVG viewer stuff (QGraphicsView with SvgItem) <span style="color:#00a000"> DONE (tabs, geometry previews, toolpaths)</span></li>
   <li>in PySide, display the WebGL stuff (QEngineView)<span style="color:#00a000"> DONE</span></li>
   <li>Tool paths generation (lot of js code to understand) <span style="color:#00a000"> DONE</span></li>
+  <li>Tabs handling <span style="color:#00a000">DONE </span> (handled differently than is jsCut)</li>
   <li>G-Code generation with spindle control (actually absent in <strong>jsCut</strong> -wow! what a feature!-) <span style="color:#00a000">DONE</span></li>
   <li>G-Code viewer (as in Candle)<span style="color:#00a000"> DONE</span></li>
-  <li>Tabs handling <span style="color:#00a000">DONE </span> (handled differently than is jsCut)</li>
 </ul>
 
 <p>After that</p>
