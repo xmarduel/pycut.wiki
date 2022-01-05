@@ -55,3 +55,16 @@ this purpose (<span style="color:#ff0080">TODO</span>)</p>
   <li>Migrating WebGL stuff to "native" python ? (QtOpenGL) <span style="color:#ff0080">TODO</span></li>
   <li>or using opencamlib (they say its ok but the GUI has to be done by the client app) <span style="color:#ff0080">TODO</span></li>
 </ul>
+
+<p>Then</p>
+<p>It should not be necessary to pass to PyCut svg with only "paths" svg elements. All svg elements</p>
+<ul>
+  <li>&lt;rect&gt;</li>
+  <li>&lt;circle&gt;</li>
+  <li>&lt;ellipse&gt;</li>
+  <li>&lt;polygon&gt;</li>
+  <li>&lt;line&gt;</li>
+  <li>&lt;polylines&gt;</li>
+</ul> 
+<p> should be loadable (as well as &lt;path&gt; of course). The &lt;text&gt; elements have to be exported as path as well.</p>
+<p> Inkscake export to paths could be used internally (transparently to the user), so the "problem" would be (nearly) resolved. Nearly? Inkscape export to "paths" does not resolve the possible transformations, and PyCut <strong>needs</strong> paths without transformations. This problem is anyway already  present in PyCut</p>
