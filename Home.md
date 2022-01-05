@@ -67,4 +67,8 @@ this purpose (<span style="color:#ff0080">TODO</span>)</p>
   <li>&lt;polylines&gt;</li>
 </ul> 
 <p> should be loadable (as well as &lt;path&gt; of course). The &lt;text&gt; elements have to be exported as path as well.</p>
-<p> Inkscake export to paths could be used internally (transparently to the user), so the "problem" would be (nearly) resolved. Nearly? Inkscape export to "paths" does not resolve the possible transformations, and PyCut <strong>needs</strong> paths without transformations. This problem is anyway already  present in PyCut</p>
+<p> Inkscake export to paths could be used internally (transparently to the user), so the "problem" would be resolved.</p>
+<p>By the way, such an export keeps the possible elements transformations, and PyCut <strong>needs</strong> paths without transformations.</p>
+
+<p>This problem is anyway already present in PyCut. The Inkscape user has to resolve the existing transformations. 
+A way to do this is to group/ungroup the items with transformations inside the Inkscape GUI.</p>
