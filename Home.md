@@ -59,16 +59,15 @@ this purpose (<span style="color:#ff0080">TODO</span>)</p>
 <p>Then</p>
 <p>It should not be necessary to pass to PyCut svg with only "paths" svg elements. All svg elements</p>
 <ul>
-  <li>&lt;rect&gt;</li>
-  <li>&lt;circle&gt;</li>
-  <li>&lt;ellipse&gt;</li>
-  <li>&lt;polygon&gt;</li>
-  <li>&lt;line&gt;</li>
-  <li>&lt;polylines&gt;</li>
+  <li>&lt;rect&gt;  DONE [svgpathtools missing rounded corners]</li>
+  <li>&lt;circle&gt; DONE</li>
+  <li>&lt;ellipse&gt; DONE </li>
+  <li>&lt;polygon&gt; DONE </li>
+  <li>&lt;line&gt; DONE</li>
+  <li>&lt;polyline&gt; DONE</li>
 </ul> 
-<p> should be loadable (as well as &lt;path&gt; of course). The &lt;text&gt; elements have to be exported as path as well.</p>
-<p> Inkscake export to paths could be used internally (transparently to the user), so the "problem" would be resolved.</p>
-<p>By the way, such an export keeps the possible elements transformations, and PyCut <strong>needs</strong> paths without transformations.</p>
+<p> should be loadable (as well as &lt;path&gt; of course) DONE thanks to svgpathtools stuff. The &lt;text&gt; elements still have to be exported as path.</p>
+<p>Can svgpathtools resolves the transformations ? to check. PyCut <strong>needs</strong> paths/shapes without transformations.</p>. 
 
-<p>This problem is anyway already present in PyCut. The Inkscape user has to resolve the existing transformations. 
-A way to do this is to group/ungroup the items with transformations inside the Inkscape GUI.</p>
+<p> Inkscake export to paths could also be used internally (transparently to the user), so the "problem" would be resolved.</p>
+<p> A way to do this is to group/ungroup the items with transformations inside the Inkscape GUI.</
