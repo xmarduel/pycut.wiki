@@ -1,6 +1,6 @@
 <h2>PyCut</h2>
 
-**Warning: PyCut is still in early stage and rapid development, the software is completely beta (but usable).**
+**Warning: PyCut is still in early stage and ~~rapid development~~, the software is completely beta (but usable).**
 
 <p><strong>PyCut</strong> is a clone of <strong>jsCut</strong>, the excellent (at least for beginners) 
 CAM, web-based programm, that takes as input svg files and generates G-Code. 
@@ -66,8 +66,8 @@ this purpose (<span style="color:#ff0080">TODO</span>)</p>
   <li>&lt;line&gt; DONE</li>
   <li>&lt;polyline&gt; DONE</li>
 </ul> 
-<p> should be loadable (as well as &lt;path&gt; of course) DONE thanks to svgpathtools stuff. The &lt;text&gt; elements still have to be exported as path.</p>
-<p>Can svgpathtools resolves the transformations ? to check. PyCut <strong>needs</strong> paths/shapes without transformations.</p>. 
+<p> should be loadable (as well as &lt;path&gt; of course) DONE thanks to svgpathtools stuff. The &lt;text&gt; elements still have to be exported as path IN PROGRESS.</p>
+<p>Can svgpathtools resolves the transformations ? to check. PyCut <strong>needs</strong> paths/shapes without transformations.</p>
 
-<p> Inkscake export to paths could also be used internally (transparently to the user), so the "problem" would be resolved.</p>
-<p> A way to do this is to group/ungroup the items with transformations inside the Inkscape GUI.</
+<p> Inkscake export to paths could also be used internally (transparently to the user), so the "problem" would be resolved.
+A way to do this is to group/ungroup the items with transformations inside the Inkscape GUI.</
