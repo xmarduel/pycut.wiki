@@ -23,7 +23,7 @@ The toolpaths are calculated with the <strong>Shapely</strong> library. <strong>
 
 <p>All in all, Shapely is far less forgiving than ClipperLib, and because of this I have certainly introduced in this version a lot of new bugs. But the dependency on ClipperLib is gone, so hopefully more users can discover (the bugs of) <strong>PyCut</strong>. When running <strong>PyCut</strong>, please observe the console output for possible exceptions...</p>
 
-<p>Positive thing about <strong>Shapely</strong>, this has to be pointed out, is that the programmer as full control over everything, so things can be fixed/improved, so thank you <strong>Shapely</strong> in all cases.</p>
+<p>Positive thing about <strong>Shapely</strong>, this has to be pointed out, is that the programmer has full control over everything, so things can be fixed/improved, so thank you <strong>Shapely</strong> in all cases.</p>
 
 <p>Hopefully there will be users that will be able to contribute (and fix problems). There is a developper doc for 
 this purpose (<span style="color:#ff0080">TODO</span>)</p>
