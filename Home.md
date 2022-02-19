@@ -19,11 +19,11 @@ although free, makes limitations (among others) on the choices of the fonts
 - which is quite a shame...</p>
 
 <p>So <strong>PyCut</strong> is written in python, with the GUI with PySide6. I actually use Python-3.9. 
-The toolpaths are calculated with the <strong>Shapely</strong> library. <strong>Shapely</strong> had been with no doubt superior than the ClipperLib for separating tabs (line/polygon intersection). But moving from ClipperLib to Shapely has been a (very) tough job. This is due to my inexperience but also to the fact that Shapely is, well, strange. One function may returns different structure type: For example, polygons intersection may return a "Polygon", or a "MultiPolygon", or something else, or even something else again. Ok I understand the principe, but why not return per default a list of "Geometries". Because the user at the end of the day has to check anyway which type of object is returned for further processing. This is maybe the reason why the Shapely doc indeed does not indicate what the functions are actually returning... Further, Shapely may return "invalid" structures, or non-oriented Polygons (when input was "oriented") and so on and so one. </p>
+The toolpaths are calculated with the <strong>Shapely</strong> library. <strong>Shapely</strong> had been with no doubt superior than the ClipperLib for separating tabs (line/polygon intersection). But moving from ClipperLib to Shapely has been a (very) tough job. This is due to my inexperience but also to the fact that Shapely is, well, strange. One function may returns different structure type: For example, polygons intersection may return a "Polygon", or a "MultiPolygon", or something else, or even something else again. Ok I understand the principe, but why not return per default a list of "Geometries". Because the user at the end of the day has to check anyway which type of object is returned for further processing. This is maybe the reason why the Shapely doc indeed does not indicate what the functions are actually returning... Further, Shapely may return "invalid" structures, or non-oriented Polygons (when input was "oriented") and so on and so on.</p>
 
-<p>All in all, Shapely is far less forgiving than ClipperLib, and because of this I have certainly introduced in this version a lot of new bugs. But the dependency on ClipperLib is gone, so hopefully more users can discover (the bugs of) PyCut. When running PyCut, please observe the console output for possible exceptions...</p>
+<p>All in all, Shapely is far less forgiving than ClipperLib, and because of this I have certainly introduced in this version a lot of new bugs. But the dependency on ClipperLib is gone, so hopefully more users can discover (the bugs of) <strong>PyCut</strong>. When running <strong>PyCut</strong>, please observe the console output for possible exceptions...</p>
 
-<p>Positive thing about Shapely, this has to be said, is that the programmer as control over everything, so things can be fixed/improved, so thank you Shapely in all cases.</p>
+<p>Positive thing about <strong>Shapely</strong>, this has to be pointed out, is that the programmer as full control over everything, so things can be fixed/improved, so thank you <strong>Shapely</strong> in all cases.</p>
 
 <p>Hopefully there will be users that will be able to contribute (and fix problems). There is a developper doc for 
 this purpose (<span style="color:#ff0080">TODO</span>)</p>
@@ -43,7 +43,7 @@ this purpose (<span style="color:#ff0080">TODO</span>)</p>
 <p>So the idea is the following:</p>
 <ul>
   <li>MainWindow in PySide <span style="color:#00a000"> DONE</span></li>
-  <li>in PySide, display the SVG viewer stuff (QGraphicsView with SvgItem) <span style="color:#00a000"> DONE (tabs, geometry previews, toolpaths)</span></li>
+  <li>in PySide, display the SVG viewer stuff (QGraphicsView with SvgItem) <span style="color:#00a000"> DONE (geometry previews, toolpaths, tabs)</span></li>
   <li>in PySide, display the WebGL stuff (QEngineView)<span style="color:#00a000"> DONE</span></li>
   <li>Tool paths generation <span style="color:#00a000"> DONE</span></li>
   <li>Tabs handling <span style="color:#00a000">DONE </span> (handled differently than is jsCut)</li>
