@@ -60,7 +60,7 @@ this purpose (<span style="color:#ff0080">TODO</span>)</p>
 <p>Then</p>
 <p>It should not be necessary to pass to PyCut svg with only "paths" svg elements. All svg elements</p>
 <ul>
-  <li>&lt;rect&gt;  DONE [svgpathtools missing rounded corners]</li>
+  <li>&lt;rect&gt; DONE</li>
   <li>&lt;circle&gt; DONE</li>
   <li>&lt;ellipse&gt; DONE </li>
   <li>&lt;polygon&gt; DONE </li>
