@@ -68,7 +68,7 @@ this purpose (<span style="color:#ff0080">TODO</span>)</p>
   <li>&lt;polyline&gt; DONE</li>
 </ul> 
 <p> should be loadable (as well as &lt;path&gt; of course) DONE thanks to svgpathtools stuff. The &lt;text&gt; elements still have to be exported as path IN PROGRESS.</p>
-<p>Can svgpathtools resolves the transformations ? No. PyCut <strong>needs</strong> paths/shapes without transformations.</p>
+<p>Can svgpathtools resolves the transformations ? No. But svgelements can ! PyCut <strong>needs</strong> paths/shapes without transformations.</p>
 
 <ul>
 <li>TODO: resolve elements defined in &lt;defs&gt; </li>
