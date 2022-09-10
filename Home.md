@@ -18,7 +18,8 @@ works, and how easy (or hard) it is to achieve. Well, it is not so easy
 although free, makes limitations (among others) on the choices of the fonts
 - which is quite a shame...</p>
 
-<p>So <strong>PyCut</strong> is written in python, with the GUI with PySide6. I actually use Python-3.9. 
+<p>So <strong>PyCut</strong> is written in python, with the GUI with PySide6. Python-3.10 is mandatory because of the new python annotations which are
+not backwards compatible. 
 The toolpaths are calculated with the <strong>Shapely</strong> library. <strong>Shapely</strong> had been with no doubt superior than the ClipperLib for separating tabs (line/polygon intersection). But moving from ClipperLib to Shapely has been a (very) tough job. This is due to my inexperience but also to the fact that Shapely is, well, strange. One function may returns different structure type: For example, polygons intersection may return a "Polygon", or a "MultiPolygon", or something else, or even something else again. Ok I understand the principe, but why not return per default a list of "Geometries". Because the user at the end of the day has to check anyway which type of object is returned for further processing. This is maybe the reason why the Shapely doc indeed does not indicate what the functions are actually returning... Further, Shapely may return "invalid" structures, or non-oriented Polygons (when input was "oriented") and so on and so on.</p>
 
 <p>All in all, Shapely is far less forgiving than ClipperLib, and because of this I have certainly introduced in this version a lot of new bugs. But the dependency on ClipperLib is gone, so hopefully more users can discover (the bugs of) <strong>PyCut</strong>. When running <strong>PyCut</strong>, please observe the console output for possible exceptions...</p>
@@ -53,7 +54,7 @@ this purpose (<span style="color:#ff0080">TODO</span>)</p>
 
 <p>After that</p>
 <ul>
-  <li>Migrating WebGL stuff to "native" python ? (QtOpenGL) <span style="color:#ff0080">TODO</span></li>
+  <li>Migrating WebGL stuff to "native" python (QtOpenGL) ? well the jsCut stuff is excellent and is actually embeded in PyCut through QWebEngine</li>
   <li>or using opencamlib (they say its ok but the GUI has to be done by the client app) <span style="color:#ff0080">TODO</span></li>
 </ul>
 
@@ -67,12 +68,9 @@ this purpose (<span style="color:#ff0080">TODO</span>)</p>
   <li>&lt;line&gt; DONE</li>
   <li>&lt;polyline&gt; DONE</li>
 </ul> 
-<p> should be loadable (as well as &lt;path&gt; of course) DONE thanks to svgpathtools stuff. The &lt;text&gt; elements still have to be exported as path IN PROGRESS.</p>
-<p>Can svgpathtools resolves the transformations ? No. But svgelements can ! PyCut <strong>needs</strong> paths/shapes without transformations.</p>
+<p> should be loadable (as well as &lt;path&gt; of course) DONE thanks to svgpathtools stuff. </p>
 
 <ul>
-<li>TODO: resolve elements defined in &lt;defs&gt; </li>
+<li>The &lt;text&gt; elements still have to be exported as path. There is an utility in PyCut for this which is still experimental : IN PROGRESS!</li>
+<li>Shapes/paths items defined in the defs and used through the <strong>&lt;use&gt;</strong> tag, with or without transformations ? IN PROGRESS! There is a second utility in PyCut to resolve these items, which could be integrated right into PyCut transparently to the user.</li>
 </ul>
-
-<p> Inkscake export to paths could also be used internally (transparently to the user), so the "problem" would be resolved.
-A way to do this is to group/ungroup the items with transformations inside the Inkscape GUI.</
