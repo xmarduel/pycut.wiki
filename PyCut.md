@@ -1,5 +1,3 @@
-<h2>PyCut</h2>
-
 **Warning: PyCut is still in early stage and ~~rapid development~~, the software is completely beta (but usable).**
 
 <p><strong>PyCut</strong> is a clone of <strong>jsCut</strong>, the excellent (at least for beginners) 
