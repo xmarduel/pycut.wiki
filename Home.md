@@ -32,14 +32,14 @@ this purpose (<span style="color:#ff0080">TODO</span>)</p>
 
 <p>The excellent things from <strong>jsCut</strong> are (among others):</p>
 <ul>
-  <li>a great svg viewer, with an API to add svg path(s) to the viewer content:
+  <li>a great svg viewer, with an API (snap.js) to add svg path(s) to the viewer content:
 	  <ul>
 	    <li>in black the regions of the geometry that will be affected</li>
 	    <li>in green the calculated toolpaths</li>
 	  </ul>
   </li>
   <li>a great gcode simulator -in webgl-</li>
-  <li>the CAM stuff, based on the Clipper library (simple enough for me)</li>
+  <li>the CAM stuff, based on the Clipper library</li>
 </ul>
 
 <p>So the idea is the following:</p>
@@ -69,7 +69,7 @@ this purpose (<span style="color:#ff0080">TODO</span>)</p>
   <li>&lt;line&gt; DONE</li>
   <li>&lt;polyline&gt; DONE</li>
 </ul> 
-<p> should be loadable (as well as &lt;path&gt; of course) DONE thanks to svgpathtools stuff. </p>
+<p> should be loadable (as well as &lt;path&gt; of course) DONE thanks to svgelements stuff. </p>
 
 <ul>
 <li>The &lt;text&gt; elements still have to be exported as path. There is an utility in PyCut (<strong>svgtext2svgpath.py</strong>) for this which is still experimental and could be integrated into PyCut: IN PROGRESS!</li>
