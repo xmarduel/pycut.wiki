@@ -57,6 +57,7 @@ this purpose (<span style="color:#ff0080">TODO</span>)</p>
 <ul>
   <li>Migrating WebGL stuff to "native" python (QtOpenGL) ? well the jsCut stuff is excellent and is actually embedded in PyCut through QWebEngineView</li>
   <li>or using opencamlib / cutsim (but it seems it uses linuxCNC gcode interpreter to eval the path, so maybe linux only) <span style="color:#ff0080">POSTPONED</span></li>
+  <li> toolpaths calculated with opencamlib ? </li>
 </ul>
 
 <p>Then</p>
