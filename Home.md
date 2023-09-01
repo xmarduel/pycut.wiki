@@ -12,10 +12,6 @@ works, and how easy (or hard) it is to achieve. Well, it is not so easy
 (but stealing jsCut code helps). And I learned about jsCut through the 
 <a href="https://cncphilosophy.com/svg-to-G-Code">CnC Philosophy</a> pages.</p>
 
-<p>By the way,I began to use <strong>jsCut</strong> because <strong>Easel</strong> (for beginners too),
-although free, makes limitations (among others) on the choices of the fonts
-- which is quite a shame...</p>
-
 <p>So <strong>PyCut</strong> is written in python, with the GUI with PySide6. 
 Python-3.10 is mandatory because of the new python annotations which are not backwards compatible. 
 The toolpaths are calculated with the <strong>Shapely</strong> library. <strong>Shapely</strong> had been with no doubt superior than the ClipperLib (used by <strong>jsCut</strong>) for separating tabs (line/polygon intersection). 
@@ -39,7 +35,6 @@ this purpose (<span style="color:#ff0080">TODO</span>)</p>
 	  </ul>
   </li>
   <li>a great gcode simulator -in webgl-</li>
-  <li>the CAM stuff, based on the Clipper library</li>
 </ul>
 
 <p>So the idea is the following:</p>
@@ -51,12 +46,12 @@ this purpose (<span style="color:#ff0080">TODO</span>)</p>
   <li>Tabs handling <span style="color:#00a000">DONE </span></li>
   <li>G-Code generation with spindle control (actually absent in <strong>jsCut</strong> -wow! what a feature!-) <span style="color:#00a000">DONE</span></li>
   <li>G-Code viewer (as in Candle)<span style="color:#00a000"> DONE</span></li>
+  <li>G-Code simulation (as in JsCut)<span style="color:#00a000"> DONE</span></li>
 </ul>
 
 <p>After that</p>
 <ul>
-  <li>Migrating WebGL stuff to "native" python (QtOpenGL) ? well the jsCut stuff is excellent and is actually embedded in PyCut through QWebEngineView</li>
-  <li>or using opencamlib / cutsim (but it seems it uses linuxCNC gcode interpreter to eval the path, so maybe linux only) <span style="color:#ff0080">POSTPONED</span></li>
+  <li> using opencamlib / cutsim for gcode simulation ? (but it seems it uses linuxCNC gcode interpreter to eval the path, so maybe linux only) <span style="color:#ff0080">POSTPONED</span></li>
   <li> toolpaths calculated with opencamlib ? </li>
 </ul>
 
