@@ -14,17 +14,8 @@ works, and how easy (or hard) it is to achieve. Well, it is not so easy
 
 <p>So <strong>PyCut</strong> is written in python, with the GUI with PySide6. 
 Python-3.10 is mandatory because of the new python annotations which are not backwards compatible. 
-The toolpaths are calculated with the <strong>Shapely</strong> library. <strong>Shapely</strong> had been with no doubt superior than the ClipperLib (used by <strong>jsCut</strong>) for separating tabs (line/polygon intersection). 
-But moving from ClipperLib to Shapely has been a (very) tough job. This is due to my inexperience but also to the fact that Shapely is, well, 
-difficult to master).</p>
-
-<p>All in all, <strong>Shapely</strong> is far less forgiving than ClipperLib, but now <strong>PyCut</strong> is python only code, 
-so hopefully more users can discover (the bugs  of) <strong>PyCut</strong>. When running <strong>PyCut</strong>, please observe the console output for possible exceptions...</p>
-
-<p>Positive thing about <strong>Shapely</strong>, this has to be pointed out, is that the programmer has full control over everything, so things can be fixed/improved, so thank you <strong>Shapely</strong> in all cases.</p>
-
-<p>Hopefully there will be users that will be able to contribute (and fix problems). There is a developper doc for 
-this purpose (<span style="color:#ff0080">TODO</span>)</p>
+Reading/discretization of the SVG paths is done with the <strong>svgelement</strong> python module.
+The toolpaths are calculated with the <strong>Shapely</strong> library.</p>
 
 <p>The excellent things from <strong>jsCut</strong> are (among others):</p>
 <ul>
