@@ -14,8 +14,9 @@ works, and how easy (or hard) it is to achieve. Well, it is not so easy
 
 <p>So <strong>PyCut</strong> is written in python, with the GUI with PySide6. 
 Python-3.10 is mandatory because of the new python annotations which are not backwards compatible. 
-Reading/discretization of the SVG paths is done with the <strong>svgelement</strong> python module.
-The toolpaths are calculated with the <strong>Shapely</strong> library.</p>
+Reading/discretization of the SVG paths is done with the <strong>svgelements</strong> python module.
+The toolpaths are calculated with the <strong>Shapely</strong> library or the <strong>HSM_nibbler</strong>
+library.</p>
 
 <p>The excellent things from <strong>jsCut</strong> are (among others):</p>
 <ul>
